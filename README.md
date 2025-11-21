@@ -1,3 +1,19 @@
+#Quiz app
+#Functionality:
+#Add questions for quiz with answers  and store in the local database
+#Take Quiz option answer the questions
+#then generate report of the quiz  how many questions are correct or wrong with marks
+#generate report of quiz
+
+#Database: sqflite
+
+
+
+
+
+
+
+
 # quiz_app
 
 A new Flutter project.
